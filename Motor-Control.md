@@ -30,9 +30,9 @@ Channel 1 = Byte for Desired Absolute Linear Position
 PixLite will be configured to pass through Universe 16, Channel 1 to its physical DMX Output.
 ![PixLite 4 DMX512 Output](https://github.com/FoldHaus/radialumia/blob/master/RadiaLumia/docs/pixlite-4-dmx.png)
 
-[INSERT IMAGE ADVATEK CONFIGURATION]
+**[INSERT IMAGE ADVATEK CONFIGURATION]**
 
 ### Motor Controller
 The Motor Controller will be attached to the PixLite's physical DMX Output. It's control firmware will use the byte at Universe 16, Channel 1 to drive the motor to the desired position.
 
-The actuation distance is roughly 32", giving about 1/8" control resolution
+The actuation distance is roughly 32", giving about 1/8" control resolution.
